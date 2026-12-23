@@ -6,9 +6,11 @@
 
 This fork keeps the original Windows server and adds control of Android devices. For now that means an Android TV box or Android TV television: the watch talks to a small server app on the TV over Bluetooth LE, the same way it talks to the Windows app.
 
-Скачать APK для Android TV: [релиз 1.0](https://github.com/ilexahub/Wrist-Remote-for-Windows/releases/tag/1.0), файл `1.0.apk`.
+Download the Android TV APK: [release 1.2.4](https://github.com/ilexahub/Wrist-Remote-for-Windows/releases/tag/1.2.4), file `1.2.4.apk`. The earlier signed build published as `1.0` is now [1.2.3](https://github.com/ilexahub/Wrist-Remote-for-Windows/releases/tag/1.2.3).
 
-Этот форк сохраняет исходный сервер для Windows и добавляет управление Android-устройствами. Пока что это Android TV приставка или телевизор на Android TV: часы подключаются по Bluetooth LE к серверу на ТВ, так же как к программе на Windows.
+Скачать APK для Android TV: [релиз 1.2.4](https://github.com/ilexahub/Wrist-Remote-for-Windows/releases/tag/1.2.4), файл `1.2.4.apk`. Прежний подписанный выпуск `1.0` теперь называется `1.2.3`.
+
+Этот форк сохраняет исходный сервер для Windows и добавляет управление Android-устройствами. Пока что это Android TV приставка или телевизор на Android TV: часы подключаются по Bluetooth LE к серверу на ТВ, так же как к программе на Windows. Курсор на телевизоре виден в режимах мыши и скрывается на экране System, при отключении часов и через минуту бездействия.
 
 ## English
 
